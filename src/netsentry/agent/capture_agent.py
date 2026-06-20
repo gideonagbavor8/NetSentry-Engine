@@ -2,6 +2,8 @@ import socket
 import sys
 from scapy.all import IP, TCP, UDP, Raw, sniff
 
+import utils.transport
+import utils.session
 # Connection settings for the local dashboard server link
 SERVER_IP = "127.0.0.1"
 SERVER_PORT = 9999
